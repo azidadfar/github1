@@ -1,0 +1,151 @@
+
+.box1{width: 1510px;
+    height: 80px;
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+}
+
+.b2{ font-size: 45px;
+    font-family: "2  Mitra";
+
+}
+.b3{
+    font-size: 45px;
+}
+.box2{background-image: url("banner2.png");width: 1510px;height: 650px;
+
+}
+.o2{
+    font-size: 80px;
+    font-family:"2  Kaj";
+    color: white;
+    position: absolute;top: 160px;
+    left: 580px;
+}
+.o3{
+    font-size: 33px;
+    color: white;
+    position: absolute;top: 410px;
+    left: 480px;
+}
+.link{
+    background-color: rgb(5, 193, 210);
+    font-size:18px;
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    position: absolute;top: 600px;
+    left: 700px;
+}
+box3{
+    width: 1510px;
+    height: 80px;
+
+}
+.f1{
+    background-color: #042042;
+    width: 1510px;
+    height: 80px;
+    display: flex;
+    color: white;
+    font-size: 25px;
+   font-family: "2  Mitra_4 (MRT)";
+}
+.k1{background-color: rgba(1, 24, 82, 0.79);
+    color: white;
+    font-size: 22px;
+    font-family: "2  Mitra_4 (MRT)";
+}
+.k2{background-color: rgba(1, 24, 82, 0.79);
+    font-size: 22px;
+    font-family: "2  Mitra_4 (MRT)";
+}
+.k3{background-color: rgba(1, 24, 82, 0.79);
+    font-size: 22px;
+    font-family: "2  Mitra_4 (MRT)";
+}
+.mtn{
+    width: 1510px;
+    height: 150px;
+}
+.m1{
+    font-size: 25px;
+    display: flex;justify-content: center;
+}
+.m2{
+    font-size: 18px;
+    display: flex;justify-content: center;
+}
+.aks{
+    width: 1510px;
+    height: 700px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.h1{
+    position: absolute;left: 129px;
+    top: 1200px;
+    color: white;
+
+}
+.h2{
+    position: absolute;left:585px;
+    top: 1200px;
+    color: white;
+}
+.h3{
+    position: absolute;left: 1060px;
+    top: 1200px;
+    color: white;;
+}
+.h4{
+    position: absolute;left: 129px;
+    top: 1550px;
+    color: white;
+}
+.h5{
+    position: absolute;left: 585px;
+    top: 1550px;
+   color: white;
+}
+.h6{
+    position: absolute;left: 1060px;
+    top: 1550px;
+    color: white;
+}
+.box6{
+    background-image: url("newsletter.png");width: 1510px;height: 230px;
+font-size: 23px;
+    display: flex;
+    justify-content: center;
+    color: white;
+
+}
+.input{
+    background-color: white;
+    font-size: 18px;
+}
+.box5{
+    background-image: url("video.png");width: 1510px;height: 610px;
+    font-size: 50px;
+    color: white;
+display: flex;
+    justify-content: center;
+}
+
+
+
+
+.footer{
+    background-color: #042042;
+height: 200px;
+    width: 1510px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    color: white;
+    font-size: 14px;
+}
